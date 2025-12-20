@@ -1,6 +1,6 @@
-# MS Project ↔ Microsoft Planner Sync
+# Microsoft Project ↔ Microsoft Planner Sync
 
-A browser extension for Microsoft Edge and Chrome that helps synchronize tasks between Microsoft Planner and Microsoft Project (XML). It supports export, import, and selective (smart) syncing so you can round-trip edits between Planner and Project for the Web.
+A browser extension for Microsoft Edge and Chrome that helps synchronize tasks between Microsoft Planner and Microsoft Project (XML). It supports export, import, and selective (smart) syncing for Basic and Premium Plans, so you can round-trip edits between Planner and Project desktop app.
 
 This repository contains the extension source code, test files, and developer notes.
 
@@ -18,7 +18,7 @@ This repository contains the extension source code, test files, and developer no
 
 Prerequisites:
 - Microsoft Edge or Google Chrome
-- Access to Microsoft Planner and Project for the Web
+- Access to Microsoft Planner and Microsoft Project Desktop
 
 Installation:
 
@@ -36,23 +36,25 @@ Notes:
 
 Import (Project XML → Planner):
 
-1. Export your Project file to MS Project XML from the Project desktop app
+1. Export your Project file to Microsoft Project XML from the Project desktop app
 2. In the extension sidebar, choose the XML file and preview the changes
 3. Apply changes to create or update Planner tasks
 
 Export (Planner → Project XML):
 
-1. Use the extension's Export action to generate an MS Project compatible XML
+1. Use the extension's Export action to generate an Microsoft Project compatible XML
 2. Downloaded XML can be opened in the Project desktop app for editing
 3. Re-import the edited XML to apply changes back to Planner
 
 Round-trip workflow: Export → edit in Project → re-import and apply differences (only changed fields are updated)
 
+Basic and Premium: Both Basic and Premium Plans are supported
+
 ## Security & Privacy
 
 - The extension operates in your browser using your active Planner session; actions are performed on behalf of the signed-in user.
 - No account or persistent credentials are required by the extension itself for basic import/export.
-- The extension does not upload your project data to any third-party servers as part of the core sync flow.
+- The extension does not upload your project data to any third-party servers.
 - If you publish or distribute this extension publicly, please include a clear privacy policy and follow browser store policies.
 
 ## License
